@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu Kumar | Software Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Himanshu Kumar, a Final Year B.Tech IT student seeking Software Developer opportunities.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-logo">H<span>K</span></div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress" id="scroll-progress"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">Himanshu<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#creativity" class="nav-link">Creativity</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#creativity" class="mobile-link">Creativity</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="greeting reveal">Hi, I am</p>
+                    <h1 class="hero-title reveal delay-1"><span class="typed-text"></span><span class="cursor">|</span></h1>
+                    <h2 class="hero-subtitle reveal delay-2">Software Developer <span class="divider">|</span> Java Programmer <span class="divider">|</span> Frontend Developer</h2>
+                    
+                    <p class="hero-desc reveal delay-3">
+                        Final Year B.Tech Information Technology student passionate about building user-friendly web applications, solving problems through Java and DSA, and exploring creative storytelling through photography and videography.
+                    </p>
+                    <p class="tagline reveal delay-4">
+                        "Building digital solutions with code and capturing stories through the lens."
+                    </p>
+
+                    <div class="hero-cta reveal delay-5">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="./assets/Himanshu_Kumar_Resume.pdf" target="_blank" class="btn btn-outline">View Resume</a>
+                        <a href="#contact" class="btn btn-text">Contact Me &rarr;</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal delay-3">
+                    <div class="hero-image-backdrop"></div>
+                    <img src="./assets/images/profile-1.jpg" alt="Himanshu Kumar" class="hero-profile-img glass-card">
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about" aria-label="Scroll Down">
+                    <div class="mouse"></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image-wrapper reveal">
+                        <img src="./assets/images/profile-2.jpg" alt="Himanshu Kumar Portrait" class="about-profile-img glass-card">
+                    </div>
+                    <div class="about-text reveal delay-1">
+                        <p>I am a Final Year B.Tech IT student with a strong foundation in <strong>Software Development</strong>. My journey revolves around mastering <strong>DSA with Java</strong> and crafting intuitive user interfaces through <strong>Frontend Development</strong>.</p>
+                        <p>I thrive on problem-solving and continuous learning. Beyond the screen and code, I have a deep interest in <strong>Photography and Videography</strong>—finding creative ways to tell visual stories.</p>
+                        
+                        <div class="career-objective">
+                            <h3>Career Objective</h3>
+                            <p>I aim to begin my career as a Software Developer where I can leverage my skills in Java, Data Structures & Algorithms, and Web Development while continuously learning modern technologies and contributing to impactful products.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-stats reveal delay-2">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon">🎓</div>
+                            <h3>Education</h3>
+                            
+                            <div class="edu-item">
+                                <p><strong>Netaji Subhash Engineering College</strong></p>
+                                <p class="sub-text">B.Tech Information Technology</p>
+                                <p class="highlight-text">CGPA: 7.7</p>
+                            </div>
+                            
+                            <div class="edu-item" style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color);">
+                                <p><strong>St. John Secondary School</strong></p>
+                                <p class="sub-text">Intermediate (12th)</p>
+                                <p class="highlight-text">Percentage: 84.2%</p>
+                            </div>
+                            
+                            <div class="edu-item" style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color);">
+                                <p><strong>D.A.V Public School</strong></p>
+                                <p class="sub-text">Matriculation (10th)</p>
+                                <p class="highlight-text">Percentage: 87.2%</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon">🏆</div>
+                            <h3>Achievements</h3>
+                            <ul class="achievement-list">
+                                <li>DSA with Java Certification</li>
+                                <li>Smart India Hackathon Participation</li>
+                                <li>Technical Event Volunteer</li>
+                                <li>Class Representative</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="stat-card glass-card" style="display: flex; justify-content: space-around; text-align: center; padding: 2rem 1rem;">
+                            <div>
+                                <h4 style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;">3+</h4>
+                                <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 500;">Projects</p>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;">150+</h4>
+                                <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 500;">LeetCode</p>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 2rem; color: var(--accent); margin-bottom: 0.5rem;">2+</h4>
+                                <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 500;">Courses</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section bg-secondary">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-category glass-card reveal">
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal delay-1">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">React.js</span>
+                            <span class="tag">Responsive Design</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal delay-2">
+                        <h3>CS Fundamentals</h3>
+                        <div class="skill-tags">
+                            <span class="tag">OOPs</span>
+                            <span class="tag">DBMS</span>
+                            <span class="tag">Computer Networks</span>
+                            <span class="tag">Data Structures</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal delay-3">
+                        <h3>Tools & Version Control</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Featured Work</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-wrapper">
+                            <img src="./assets/images/playground-mockup.png" alt="Online Coding Playground" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://coding-playground-ten.vercel.app/" target="_blank" class="view-btn">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Online Coding Playground</h3>
+                            <p>A browser-based coding playground allowing users to write and execute HTML, CSS, and JavaScript in real time with instant preview functionality.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">HTML</span><span class="tech-pill">CSS</span><span class="tech-pill">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal delay-1">
+                        <div class="project-img-wrapper">
+                            <img src="./assets/images/omstudio-mockup.png" alt="OM Studio Website" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://om-studion.vercel.app/" target="_blank" class="view-btn">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>OM Studio Website</h3>
+                            <p>Designed and developed a professional photography studio website showcasing services, framing solutions, gallery work, and business information.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">React</span><span class="tech-pill">CSS</span><span class="tech-pill">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-img-wrapper">
+                            <img src="./assets/images/todo-mockup.png" alt="To-Do List Application" class="project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="view-btn">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>To-Do List Application</h3>
+                            <p>Dynamic React application supporting task management with complete CRUD operations (add, update, delete functionality).</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">React</span><span class="tech-pill">Hooks</span><span class="tech-pill">CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal delay-1">
+                        <div class="project-img-wrapper">
+                            <img src="./assets/images/rps-mockup.png" alt="Rock Paper Scissors Game" class="project-img">
+                            <div class="project-overlay">
+                                <a href="#" class="view-btn">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Rock Paper Scissors</h3>
+                            <p>Interactive browser game featuring score tracking, game logic, and a responsive, engaging user interface.</p>
+                            <div class="project-tech">
+                                <span class="tech-pill">React</span><span class="tech-pill">Hooks</span><span class="tech-pill">CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creativity Section -->
+        <section id="creativity" class="creativity section bg-secondary">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Beyond Coding</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <p class="creativity-intro reveal">
+                    When I'm not coding, I enjoy photography and videography. I love capturing moments, experimenting with visual storytelling, and exploring creative perspectives through images and videos.
+                </p>
+
+                <div class="creative-grid">
+                    <div class="creative-card glass-card reveal">
+                        <div class="creative-img" style="background-image: url('./assets/images/creative-photography.jpg');"></div>
+                        <div class="creative-info">
+                            <h4>Photography</h4>
+                            <p>Capturing raw moments</p>
+                            <a href="https://instagram.com/himanshu_om30" target="_blank" style="color: var(--accent); font-size: 0.9rem; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                @himanshu_om30
+                            </a>
+                        </div>
+                    </div>
+                    <div class="creative-card glass-card reveal delay-1">
+                        <div class="creative-img" style="background-image: url('./assets/images/creative-videography.jpg');"></div>
+                        <div class="creative-info">
+                            <h4>Videography</h4>
+                            <p>Dynamic visual motion</p>
+                        </div>
+                    </div>
+                    <div class="creative-card glass-card reveal delay-2">
+                        <div class="creative-img" style="background-image: url('./assets/images/creative-editing.jpg');"></div>
+                        <div class="creative-info">
+                            <h4>Creative Editing</h4>
+                            <p>Polishing the perspective</p>
+                        </div>
+                    </div>
+                    <div class="creative-card glass-card reveal delay-3">
+                        <div class="creative-img" style="background-image: url('./assets/images/creative-storytelling.jpg');"></div>
+                        <div class="creative-info">
+                            <h4>Storytelling</h4>
+                            <p>Narratives through lenses</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Feedback Section -->
+        <section id="feedback" class="feedback section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Anonymous Feedback</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="feedback-container glass-card reveal">
+                    <p class="feedback-intro">I'm always looking to improve! Feel free to leave any anonymous feedback regarding my portfolio, projects, or anything else. Your identity remains completely hidden.</p>
+                    <form class="feedback-form" action="https://formsubmit.co/himanshuom8888@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="New Anonymous Feedback from Portfolio!">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="text" name="_honey" style="display:none">
+                        <div class="form-group">
+                            <textarea name="feedback" id="feedback-message" rows="5" placeholder="Write your honest thoughts here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Submit Anonymous Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-secondary">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel reveal">
+                        <h3>Let's build something amazing together.</h3>
+                        <p class="contact-desc">I am currently open for Software Developer roles. Feel free to reach out if you're looking for a driven, passionate developer to join your team.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="method">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div>
+                                    <p class="method-title">Email Me</p>
+                                    <a href="mailto:himanshuom8888@gmail.com">himanshuom8888@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="method">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div>
+                                    <p class="method-title">Call Me</p>
+                                    <a href="tel:+917301336655">+91 7301336655</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links-row">
+                            <a href="https://www.linkedin.com/in/himanshu-kumar88/" target="_blank" aria-label="LinkedIn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </a>
+                            <a href="https://github.com/himanshuom" target="_blank" aria-label="GitHub">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-panel glass-card reveal delay-1">
+                        <form class="contact-form" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="4" placeholder="How can I help you?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year">2026</span> Designed and Developed by <strong>Himanshu Kumar</strong></p>
+                <div class="footer-social">
+                    <a href="https://github.com/himanshuom" target="_blank" aria-label="GitHub">GH</a>
+                    <a href="https://www.linkedin.com/in/himanshu-kumar88/" target="_blank" aria-label="LinkedIn">IN</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
